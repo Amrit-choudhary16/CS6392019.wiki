@@ -19,7 +19,7 @@ Pen & Paper Design-
 ![USER PROFILE PAGE](https://github.com/Amrit-choudhary16/CS6392019/blob/master/PEN%20%26%20PAPER%20DESIGN/0006.jpg)
 
 #UPLOAD PAGE
-![UPLOAD PAGE](hhttps://github.com/Amrit-choudhary16/CS6392019/blob/master/PEN%20%26%20PAPER%20DESIGN/0007.jpg)
+![UPLOAD PAGE](https://github.com/Amrit-choudhary16/CS6392019/blob/master/PEN%20%26%20PAPER%20DESIGN/0007.jpg)
 
 #SETTING PAGE
 ![SETTING PAGE](https://github.com/Amrit-choudhary16/CS6392019/blob/master/PEN%20%26%20PAPER%20DESIGN/0008.jpg)
