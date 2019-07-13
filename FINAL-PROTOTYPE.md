@@ -1,1 +1,1 @@
-The apk to the final prototype is available at - https://github.com/Amrit-choudhary16/CS6392019/blob/master/Final%20Project/OnlinePhotoLibraryFinalPrototype.apk
+The apk of the final prototype is available at - https://github.com/Amrit-choudhary16/CS6392019/blob/master/Final%20Project/OnlinePhotoLibraryFinalPrototype.apk
